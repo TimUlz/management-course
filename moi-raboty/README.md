@@ -1,23 +1,13 @@
 # Мои работы
 
-## Сданные работы
-
-- [13 сентября](https://docs.google.com/document/d/1oUS6p98A3dtpauiacx7387cDBdFsMXODce1cPdyoM9s/edit)
-- [16 сентября](https://docs.google.com/document/d/1XzEGJUbzmQcs65GXofhcEw2LY8SPWr34IPzn7fjFAL4/edit)
-- [18 октября](https://docs.google.com/document/d/1S8fT8Vikk8ZPTlCzNWVXbIuGj4cTs-Lczhq-DudJr0g/edit)
-
-## Подготовленные ответы
-
-- [29 ноября — управление рисками](2026-11-29-risks.md)
-- [7 декабря — матрица RACI](2026-12-07-raci.md)
-
-Ответы подготовлены по темам из журнала. Требования из вложений нужно сверить отдельно.
-
-## Архив сданных файлов
-
-- [2026-09-05](originaly/2026-09-05.docx)
-- [2026-09-13](originaly/2026-09-13.docx)
-- [2026-09-16](originaly/2026-09-16.docx)
-- [2026-09-28](originaly/2026-09-28.docx)
-- [2026-10-11](originaly/2026-10-11.docx)
-- [2026-10-25](originaly/2026-10-25.docx)
+| № | Срок | Работа |
+|---:|---|---|
+| 1 | 2026-09-05 | [2026-09-05 — сданный файл](01_2026-09-05/rabota.docx) |
+| 2 | 2026-09-13 | [2026-09-13 — сданный файл](02_2026-09-13/rabota.docx) |
+| 3 | 2026-09-16 | [2026-09-16 — сданный файл](03_2026-09-16/rabota.docx) |
+| 4 | 2026-09-28 | [2026-09-28 — сданный файл](04_2026-09-28/rabota.docx) |
+| 5 | 2026-10-11 | [2026-10-11 — сданный файл](05_2026-10-11/rabota.docx) |
+| 6 | 2026-10-18 | [Сданная работа в Google Docs](https://docs.google.com/document/d/1S8fT8Vikk8ZPTlCzNWVXbIuGj4cTs-Lczhq-DudJr0g/edit) |
+| 7 | 2026-10-25 | [2026-10-25 — сданный файл](07_2026-10-25/rabota.docx) |
+| 8 | 2026-11-29 | [Оценка рисков IT-проектов](08_2026-11-29_riski/otchet.md) |
+| 9 | 2026-12-07 | [Матрица RACI для «Умного города»](09_2026-12-07_raci/otchet.md) |
